@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+             width="400" height="400" viewBox="0 0 400 400">
+        <rect width="400" height="400" fill="white"/>
+        <line x1="30" y1="200" x2="370" y2="200"
+              stroke="black" stroke-width="1"/>
+        <line x1="200" y1="30" x2="200" y2="370"
+              stroke="black" stroke-width="1"/>
+        <text x="375" y="195" font-size="14">I</text>
+        <text x="210" y="25" font-size="14">Q</text>
+    <circle cx="57.7" cy="342.3" r="6" fill="#2878b8"/><text x="66.7" y="333.3"
+                font-size="12" fill="black">0000</text><circle cx="57.7" cy="247.4" r="6" fill="#2878b8"/><text x="66.7" y="238.4"
+                font-size="12" fill="black">0001</text><circle cx="57.7" cy="57.7" r="6" fill="#2878b8"/><text x="66.7" y="48.7"
+                font-size="12" fill="black">0010</text><circle cx="57.7" cy="152.6" r="6" fill="#2878b8"/><text x="66.7" y="143.6"
+                font-size="12" fill="black">0011</text><circle cx="152.6" cy="342.3" r="6" fill="#2878b8"/><text x="161.6" y="333.3"
+                font-size="12" fill="black">0100</text><circle cx="152.6" cy="247.4" r="6" fill="#2878b8"/><text x="161.6" y="238.4"
+                font-size="12" fill="black">0101</text><circle cx="152.6" cy="57.7" r="6" fill="#2878b8"/><text x="161.6" y="48.7"
+                font-size="12" fill="black">0110</text><circle cx="152.6" cy="152.6" r="6" fill="#2878b8"/><text x="161.6" y="143.6"
+                font-size="12" fill="black">0111</text><circle cx="342.3" cy="342.3" r="6" fill="#2878b8"/><text x="351.3" y="333.3"
+                font-size="12" fill="black">1000</text><circle cx="342.3" cy="247.4" r="6" fill="#2878b8"/><text x="351.3" y="238.4"
+                font-size="12" fill="black">1001</text><circle cx="342.3" cy="57.7" r="6" fill="#2878b8"/><text x="351.3" y="48.7"
+                font-size="12" fill="black">1010</text><circle cx="342.3" cy="152.6" r="6" fill="#2878b8"/><text x="351.3" y="143.6"
+                font-size="12" fill="black">1011</text><circle cx="247.4" cy="342.3" r="6" fill="#2878b8"/><text x="256.4" y="333.3"
+                font-size="12" fill="black">1100</text><circle cx="247.4" cy="247.4" r="6" fill="#2878b8"/><text x="256.4" y="238.4"
+                font-size="12" fill="black">1101</text><circle cx="247.4" cy="57.7" r="6" fill="#2878b8"/><text x="256.4" y="48.7"
+                font-size="12" fill="black">1110</text><circle cx="247.4" cy="152.6" r="6" fill="#2878b8"/><text x="256.4" y="143.6"
+                font-size="12" fill="black">1111</text></svg>
